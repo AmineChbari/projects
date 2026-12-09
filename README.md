@@ -16,7 +16,7 @@
 
 ## À propos
 
-Je suis **Amine Chbari**, étudiant en Master 1 Ingénierie Logiciel à l'ISCOD, et alternant support applicatif chez Acteos.
+Je suis **Amine Chbari**, étudiant en Master Ingénierie Logiciel à l'ISCOD, et alternant support applicatif chez Acteos.
 
 Passionné par le développement web et logiciel, je travaille aussi bien côté **front-end** (Angular, React, JavaScript vanilla) que **back-end** (Node.js, Express, Java). Ce dépôt regroupe des projets allant du jeu Canvas à l'application web complète avec API REST, illustrant ma maîtrise de plusieurs stacks techniques et ma capacité à produire du code propre, maintenable et bien structuré.
 
@@ -115,5 +115,4 @@ Jeu de tir à l'arc avec cibles mobiles, oiseaux voleurs et paquets de flèches 
 ## Contact
 
 - **Email :** [aminechbaibar@gmail.com](mailto:aminechbaibar@gmail.com)
-- **Formation :** M1 Ingénierie Logiciel — ISCOD
-- **Disponibilité :** Alternance (recherche active)
+- **Formation :** Master Ingénierie Logiciel — ISCOD
